@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/dl-helper/static/css/main.32846578.css",
-    "main.js": "/dl-helper/static/js/main.c5431b8f.js",
+    "main.js": "/dl-helper/static/js/main.404880e4.js",
     "static/js/453.be146289.chunk.js": "/dl-helper/static/js/453.be146289.chunk.js",
     "static/media/fh-borrowed-time.jpeg": "/dl-helper/static/media/fh-borrowed-time.469a46aaa4b474287fde.jpeg",
     "static/media/fh-sand-in-the-hourglass.jpeg": "/dl-helper/static/media/fh-sand-in-the-hourglass.33efb83bc8c76b704575.jpeg",
@@ -22,11 +22,11 @@
     "static/media/fh-drive-recharge.jpeg": "/dl-helper/static/media/fh-drive-recharge.81c7fe69acb0505a8914.jpeg",
     "index.html": "/dl-helper/index.html",
     "main.32846578.css.map": "/dl-helper/static/css/main.32846578.css.map",
-    "main.c5431b8f.js.map": "/dl-helper/static/js/main.c5431b8f.js.map",
+    "main.404880e4.js.map": "/dl-helper/static/js/main.404880e4.js.map",
     "453.be146289.chunk.js.map": "/dl-helper/static/js/453.be146289.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.32846578.css",
-    "static/js/main.c5431b8f.js"
+    "static/js/main.404880e4.js"
   ]
 }
